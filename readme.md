@@ -129,6 +129,7 @@ Open source software packages can speed up the development process by allowing d
 - [Renovate](https://renovate.whitesourcesoftware.com/) - _WhiteSource_ - Automatically monitor and update software dependencies for multiple frameworks and languages using a CLI or git repository apps.
 - [Requires.io](https://requires.io/) - _Olivier Mansion & Alexis Tabary_ - Automated vulnerable dependency monitoring and upgrades for Python projects.
 - [Snyk Open Source](https://snyk.io/product/open-source-security-management/) - _Snyk_ - Automated vulnerable dependency monitoring and upgrades using Snyk's dedicated vulnerability database.
+- [VulnParse-Pin](https://github.com/QT-Ashley/VulnParse-Pin) - _QT-Ashley_ - Offline-first vulnerability triage engine backed by DuckDB that deduplicates multi-scanner findings, enriches with NVD/EPSS/KEV/SSVC, computes minimum patch sets, and enforces CI regression gates.
 
 ### Dynamic Analysis
 
