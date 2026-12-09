@@ -255,6 +255,7 @@ Static Analysis Security Testing (SAST) tools scan software for vulnerabilities 
 - [LGTM](https://lgtm.com/) - _Semmle_ - Scan and monitor code for security vulnerabilities using custom or built-in CodeQL queries.
 - [RIPS](https://www.ripstech.com/) - _RIPS Technologies_ - Automated static analysis for PHP, Java and Node.js projects.
 - [SemGrep](https://semgrep.dev/) - _r2c_ - Semgrep is a fast, open-source, static analysis tool that finds bugs and enforces code standards at editor, commit, and CI time.
+- [SlopCodeMonitor Action](https://github.com/evan-mercer-dev/slopcodemonitor-action) - _Evan Mercer_ - Deterministic GitHub Action scanning pull requests for AST review friction and undeclared Python imports against 7,352 open-source baselines.
 - [SonarLint](https://www.sonarlint.org/) - _SonarSource_ - An IDE plugin that highlights potential security security issues, code quality issues and bugs. 
 - [SonarQube](https://www.sonarqube.org/) - _SonarSource_ - Scan code for security and quality issues with support for a wide variety of languages.
 
