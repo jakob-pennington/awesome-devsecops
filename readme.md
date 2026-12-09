@@ -120,6 +120,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 Open source software packages can speed up the development process by allowing developers to implement functionality without having to write all of the code. However, with the open source code comes open source vulnerabilities. Dependency management tools help manage vulnerabilities in open source packages by identifying and updating packages with known vulnerabilities.
 
+- [OLEG x402 Supply-Chain & Security Audit APIs](https://x402.fored.id) - Automated SBOM/CycloneDX, OSV CVE, npm/PyPI/crates.io, Dockerfile CIS, K8s, Terraform IAM, and GitHub Actions supply-chain audit APIs (`https://x402.fored.id/mcp`) with free samples and on-demand security audits at [fored.id/audit](https://fored.id/audit).
 - [Deepfence ThreatMapper](https://github.com/deepfence/ThreatMapper) - Apache v2, powerful runtime vulnerability scanner for kubernetes, virtual machines and serverless.
 - [Dependabot](https://dependabot.com/) - _GitHub_ - Automatically scan GitHub repositories for vulnerabilities and create pull requests to merge in patched dependencies.
 - [Dependency-Check](https://owasp.org/www-project-dependency-check/) - _OWASP_ - Scans dependencies for publicly disclosed vulnerabilities using CLI or build server plugins.
