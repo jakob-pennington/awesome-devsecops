@@ -136,6 +136,7 @@ Dynamic Analysis Security Testing (DAST) is a form of black-box security testing
 
 - [Automatic API Attack Tool](https://github.com/imperva/automatic-api-attack-tool) - _Imperva_ - Perform automated security scanning against an API based on an API specification.
 - [BurpSuite Enterprise Edition](https://portswigger.net/burp/enterprise) - _PortSwigger_ - BurpSuite's web application vulnerability scanner used widely by penetration testers, modified with CI/CD integration and continuous monitoring over multiple web applications.
+- [es-python](https://github.com/EyalSec/es-python) - _EyalSec_ - Runtime testing (IAST) and protection for Python apps: run the app or its tests under es-python while a DAST scan drives it, and every request that reaches a SQL query, shell command, deserializer or file path is reported with the source and call path.
 - [Gauntlt](https://github.com/gauntlt/gauntlt) - _Gauntlt_ - A Behaviour Driven Development framework to run security scans using common security tools and test output, defined using Gherkin syntax.
 - [Netz](https://github.com/spectralops/netz) - _Spectral_ - Discover internet-wide misconfigurations, using zgrab2 and others.
 - [RESTler](https://github.com/microsoft/restler-fuzzer) - _Microsoft_ - A stateful RESTful API scanner based on peer-reviewed research papers.
