@@ -226,6 +226,7 @@ The software we write needs to use secrets (passwords, API keys, certificates, d
 - [Pinterest Knox](https://github.com/pinterest/knox) - _Pinterest_ - Securely store, rotate and audit secrets.
 - [Secrets Operations (SOPS)](https://github.com/mozilla/sops) - _Mozilla_ - Encrypt keys stored within YAML, JSON, ENV, INI and BINARY files.
 - [Teller](https://github.com/spectralops/teller) - _Spectral_ - A secrets management tool for developers - never leave your command line for secrets.
+- [trstctl](https://github.com/ctlplne/trstctl) - _ctlplne studio_ - Issues temporary database credentials and manages their renewal and revocation.
 
 
 ### Secrets Scanning
