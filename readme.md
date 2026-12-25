@@ -259,6 +259,7 @@ Static Analysis Security Testing (SAST) tools scan software for vulnerabilities 
 - [SonarQube](https://www.sonarqube.org/) - _SonarSource_ - Scan code for security and quality issues with support for a wide variety of languages.
 
 <!-- omit in toc -->
+- [Litmiq Agent & MCP Security Scan](https://github.com/litmiq/mcp-security-scanner) - _Litmiq_ - Static security scanner and GitHub Action for MCP server and AI agent repositories in TypeScript, JavaScript, Python and Go, with A+ to F grades and a CI threshold gate.
 #### C / C++
 
 - [FlawFinder](https://github.com/david-a-wheeler/flawfinder) - _David Wheeler_ - Scan C / C++ code for potential security weaknesses.
