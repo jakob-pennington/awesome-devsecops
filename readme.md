@@ -271,6 +271,7 @@ Static Analysis Security Testing (SAST) tools scan software for vulnerabilities 
 <!-- omit in toc -->
 #### Configuration Files
 - [Conftest](https://github.com/instrumenta/conftest) - _Instrumenta_ - Create custom tests to scan any configuration file for security flaws.
+- [NoctHost SSHD Config Generator](https://nocthost.com/tools/sshd-config-generator) - _NoctHost_ - Browser-based OpenSSH sshd_config hardening generator with CIS-aligned security presets.
 - [Selefra](https://github.com/selefra/selefra) - _Selefra_ - An open-source policy-as-code software that provides analytics for multi-cloud and SaaS.
 
 <!-- omit in toc -->
