@@ -257,6 +257,7 @@ Static Analysis Security Testing (SAST) tools scan software for vulnerabilities 
 - [SemGrep](https://semgrep.dev/) - _r2c_ - Semgrep is a fast, open-source, static analysis tool that finds bugs and enforces code standards at editor, commit, and CI time.
 - [SonarLint](https://www.sonarlint.org/) - _SonarSource_ - An IDE plugin that highlights potential security security issues, code quality issues and bugs. 
 - [SonarQube](https://www.sonarqube.org/) - _SonarSource_ - Scan code for security and quality issues with support for a wide variety of languages.
+- [Wardori](https://github.com/Nguyenybin2015/wardori) - _Nguyenybin2015_ - Fail-closed AppSec orchestrator (Trivy, OSV-Scanner, Opengrep, Gitleaks, Syft) with base-branch policy verification (`--policy-ref`), EPSS/KEV scoring, and self-hosted OIDC dashboard.
 
 <!-- omit in toc -->
 #### C / C++
