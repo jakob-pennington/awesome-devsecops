@@ -115,7 +115,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [SecureFlag Knowledge Base](https://knowledge-base.secureflag.com/) - _OWASP_ - A repository of information about software vulnerabilities and how to prevent them.
 
 ## Tools
-- [zero-egress-compliance-gate](https://github.com/Liebreich-dev/zero-egress-compliance-gate) - MIT-licensed offline CI/CD compliance gate for secret scanning, GDPR PII detection, and EU DORA/NIS2/ISO 27001 checks with zero external egress.
+- [zero-egress-compliance-gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - MIT-licensed offline CI/CD compliance gate for secret scanning, GDPR PII detection, and EU DORA/NIS2/ISO 27001 checks with zero external egress.
 
 ### Dependency Management
 
